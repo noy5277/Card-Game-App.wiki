@@ -1,0 +1,9 @@
+https://play.google.com/store/apps/details?id=com.etermax.preguntados.lite
+https://www.androidsis.com/en/trivia-games-for-two/
+https://play.google.com/store/apps/category/GAME_TRIVIA
+https://play.google.com/store/apps/details?id=smartowlapps.com.quiz360
+https://apkpure.com/trivia-star-free-trivia-games-offline-app/com.trivia.star.android
+https://www.vodytech.com/best-trivia-quiz-games-for-android/
+https://github.com/sromku/memory-game
+https://codecanyon.net/item/online-word-quiz-image-guess-puzzle-game-for-android/23065466
+https://androidbooth.com/guess-the-picture-trivia-mix-photo-puzzle-game-android/
